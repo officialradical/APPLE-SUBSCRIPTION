@@ -14,123 +14,315 @@
 --gold:#efc96f;
 --muted:#c9bfdc;
 }
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+
 body{
 margin:0;
 background:radial-gradient(ellipse at 50% 0,#241044,#100b25 48%);
 color:white;
 font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
 }
+
 header{
-max-width:760px;margin:auto;display:flex;
-align-items:center;justify-content:space-between;
-padding:17px 18px;border-bottom:1px solid #49346c;
+max-width:760px;
+margin:auto;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:17px 18px;
+border-bottom:1px solid #49346c;
 }
-.brand{font-size:16px;font-weight:850;line-height:1.2}
+
+.brand{
+font-size:16px;
+font-weight:850;
+line-height:1.2;
+}
+
 .brand span{color:var(--gold)}
+
 .account{
-color:white;text-decoration:none;border:1px solid #8d7ca7;
-border-radius:30px;padding:10px 14px;font-size:11px;
+color:white;
+text-decoration:none;
+border:1px solid #8d7ca7;
+border-radius:30px;
+padding:10px 14px;
+font-size:11px;
 }
-main{max-width:700px;margin:auto;padding:16px}
-.hero{text-align:center;padding:30px 8px 22px}
+
+main{
+max-width:700px;
+margin:auto;
+padding:16px;
+}
+
+.hero{
+text-align:center;
+padding:30px 8px 22px;
+}
+
 .apple-mark{
-width:82px;height:82px;margin:auto;border-radius:25px;
-display:grid;place-items:center;font-size:54px;
+width:82px;
+height:82px;
+margin:auto;
+border-radius:25px;
+display:grid;
+place-items:center;
+font-size:54px;
 background:linear-gradient(145deg,#a64bff,#2512a1);
 box-shadow:0 0 38px #873bff88;
 }
-.hero h1{font-size:clamp(32px,8vw,45px);line-height:1.12;margin:19px 0 12px}
-.gold{color:var(--gold)}
-.hero p{color:#d0c9e3;font-size:15px;line-height:1.65}
-.tag{
-display:inline-block;border:1px solid var(--gold);
-border-radius:30px;padding:10px 17px;color:#f3d37e;
-font-size:11px;letter-spacing:1.5px;margin-top:17px;
+
+.hero h1{
+font-size:clamp(32px,8vw,45px);
+line-height:1.12;
+margin:19px 0 12px;
 }
+
+.gold{color:var(--gold)}
+
+.hero p{
+color:#d0c9e3;
+font-size:15px;
+line-height:1.65;
+}
+
+.tag{
+display:inline-block;
+border:1px solid var(--gold);
+border-radius:30px;
+padding:10px 17px;
+color:#f3d37e;
+font-size:11px;
+letter-spacing:1.5px;
+margin-top:17px;
+}
+
 .services{
-display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
-gap:22px 12px;padding:22px 14px;margin:18px 0 27px;
-border:1px solid #8242d5;border-radius:25px;
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:22px 12px;
+padding:22px 14px;
+margin:18px 0 27px;
+border:1px solid #8242d5;
+border-radius:25px;
 background:linear-gradient(120deg,#281444,#18102f);
 box-shadow:0 0 25px #7134be35;
 }
-.service{text-align:center;min-width:0}
-.app-image{
-display:block;width:min(100%,104px);aspect-ratio:1/1;
-object-fit:contain;margin:0 auto 9px;border-radius:20px;
+
+.service{
+text-align:center;
+min-width:0;
 }
-.service strong{font-size:13px;white-space:nowrap}
+
+.app-image{
+display:block;
+width:min(100%,104px);
+aspect-ratio:1/1;
+object-fit:contain;
+margin:0 auto 9px;
+border-radius:20px;
+}
+
+.service strong{
+font-size:13px;
+white-space:nowrap;
+}
+
 .login{
 background:linear-gradient(145deg,#24183b,#17132d);
-border:1px solid #7044a0;border-radius:24px;
-padding:25px 22px;margin:22px 0;
+border:1px solid #7044a0;
+border-radius:24px;
+padding:25px 22px;
+margin:22px 0;
 }
-.login h2{margin:0 0 10px;font-size:28px}
-.subtitle{color:var(--muted);font-size:14px;line-height:1.65}
+
+.login h2{
+margin:0 0 10px;
+font-size:28px;
+}
+
+.subtitle{
+color:var(--muted);
+font-size:14px;
+line-height:1.65;
+}
+
 input{
-width:100%;padding:17px;border:1px solid #594272;
-border-radius:14px;background:#110d22;color:white;
-font-size:16px;margin:15px 0 13px;
+width:100%;
+padding:17px;
+border:1px solid #594272;
+border-radius:14px;
+background:#110d22;
+color:white;
+font-size:16px;
+margin:15px 0 13px;
 }
+
 button{
-width:100%;padding:16px;border:0;border-radius:14px;
+width:100%;
+padding:16px;
+border:0;
+border-radius:14px;
 background:linear-gradient(100deg,#8053ef,#5631bd);
-color:white;font-size:16px;font-weight:750;cursor:pointer;
+color:white;
+font-size:16px;
+font-weight:750;
+cursor:pointer;
 }
+
+button:active{
+transform:scale(.98);
+}
+
 .hidden{display:none!important}
-.section-title{text-align:center;font-size:29px;margin:30px 0 8px}
-.customer{text-align:center;color:#cfc3e0;font-size:13px;margin:8px 0 22px;overflow-wrap:anywhere}
+
+.section-title{
+text-align:center;
+font-size:29px;
+margin:30px 0 8px;
+}
+
+.customer{
+text-align:center;
+color:#cfc3e0;
+font-size:13px;
+margin:8px 0 22px;
+overflow-wrap:anywhere;
+}
+
 .plan-card{
-border:1px solid #7044a0;border-radius:23px;padding:20px;
-margin:17px 0;background:linear-gradient(135deg,#25183c,#17132d);
+border:1px solid #7044a0;
+border-radius:23px;
+padding:20px;
+margin:17px 0;
+background:linear-gradient(135deg,#25183c,#17132d);
 box-shadow:0 12px 30px #08051255;
 }
-.plan-card.featured{border:2px solid var(--gold)}
+
+.plan-card.featured{
+border:2px solid var(--gold);
+}
+
 .plan-label{
-display:inline-block;border:1px solid var(--gold);
-color:#f0d17d;border-radius:30px;padding:8px 13px;
-font-size:10px;letter-spacing:1.4px;margin-bottom:14px;
+display:inline-block;
+border:1px solid var(--gold);
+color:#f0d17d;
+border-radius:30px;
+padding:8px 13px;
+font-size:10px;
+letter-spacing:1.4px;
+margin-bottom:14px;
 }
-.plan-card h3{font-size:25px;margin:0 0 10px}
-.price{font-size:43px;font-weight:850;color:var(--gold);margin:8px 0}
-.price small{font-size:13px;color:#d3c8e4;font-weight:400}
-.description{color:#c7bdd9;font-size:13px;line-height:1.6}
+
+.plan-card h3{
+font-size:25px;
+margin:0 0 10px;
+}
+
+.price{
+font-size:43px;
+font-weight:850;
+color:var(--gold);
+margin:8px 0;
+}
+
+.price small{
+font-size:13px;
+color:#d3c8e4;
+font-weight:400;
+}
+
+.description{
+color:#c7bdd9;
+font-size:13px;
+line-height:1.6;
+}
+
 .plan-icons{
-display:grid;grid-template-columns:repeat(6,minmax(0,1fr));
-gap:9px;margin:18px 0;
+display:grid;
+grid-template-columns:repeat(6,minmax(0,1fr));
+gap:9px;
+margin:18px 0;
 }
-.plan-icons .app-image{width:100%;max-width:76px;border-radius:13px}
-.included{color:#e2d9e9;font-size:13px;line-height:1.6}
+
+.plan-icons .app-image{
+width:100%;
+max-width:76px;
+border-radius:13px;
+}
+
+.included{
+color:#e2d9e9;
+font-size:13px;
+line-height:1.6;
+}
+
 .pay{
-margin-top:18px;border-radius:14px;padding:16px 10px;
-font-size:15px;font-weight:800;
+margin-top:18px;
+border-radius:14px;
+padding:16px 10px;
+font-size:15px;
+font-weight:800;
 background:linear-gradient(100deg,#ffdc87,#d99c30);
 color:#171020;
 }
-.pay.purple{background:linear-gradient(100deg,#963fff,#5722ca);color:white}
+
+.pay.purple{
+background:linear-gradient(100deg,#963fff,#5722ca);
+color:white;
+}
+
 .features{
-display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
-gap:9px;margin:24px 0;
+display:grid;
+grid-template-columns:repeat(4,minmax(0,1fr));
+gap:9px;
+margin:24px 0;
 }
+
 .feature{
-background:#211b39;border:1px solid #493665;
-border-radius:16px;text-align:center;padding:14px 5px;
-font-size:11px;line-height:1.5;color:#e0d9ed;
+background:#211b39;
+border:1px solid #493665;
+border-radius:16px;
+text-align:center;
+padding:14px 5px;
+font-size:11px;
+line-height:1.5;
+color:#e0d9ed;
 }
-.feature b{display:block;font-size:22px;margin-bottom:7px;color:var(--gold)}
+
+.feature b{
+display:block;
+font-size:22px;
+margin-bottom:7px;
+color:var(--gold);
+}
+
 .notice{
-padding:14px;border-radius:13px;background:#ffffff09;
-border:1px solid #ffffff18;font-size:12px;
-color:#c5bad9;line-height:1.7;margin-top:14px;
+padding:14px;
+border-radius:13px;
+background:#ffffff09;
+border:1px solid #ffffff18;
+font-size:12px;
+color:#c5bad9;
+line-height:1.7;
+margin-top:14px;
 }
+
 footer{
-text-align:center;border-top:1px solid #493665;
-margin-top:28px;padding:24px 12px 34px;
-color:#c3b7d5;font-size:12px;line-height:1.9;
+text-align:center;
+border-top:1px solid #493665;
+margin-top:28px;
+padding:24px 12px 34px;
+color:#c3b7d5;
+font-size:12px;
+line-height:1.9;
 }
+
 footer strong{color:var(--gold)}
+
 @media(max-width:390px){
 main{padding:12px}
 .login{padding:21px 17px}
@@ -159,8 +351,14 @@ main{padding:12px}
 
 <section class="hero">
 <div class="apple-mark"></div>
+
 <h1>Premium <span class="gold">Apple</span><br>Subscription</h1>
-<p>Explore Apple's popular subscription services in one place.<br>Simple ordering and convenient payment.</p>
+
+<p>
+Explore Apple's popular subscription services in one place.<br>
+Simple ordering and convenient payment.
+</p>
+
 <div class="tag">♛ PREMIUM SUBSCRIPTION STORE</div>
 </section>
 
@@ -199,95 +397,161 @@ main{padding:12px}
 </section>
 
 <section class="login" id="login">
+
 <h2>Welcome</h2>
-<p class="subtitle">Enter your iCloud email address to continue to the subscription plans.</p>
+
+<p class="subtitle">
+Enter your iCloud email address to continue to the subscription plans.
+</p>
 
 <form id="loginForm">
-<input id="email" type="email" placeholder="Your email address" autocomplete="email" required>
+
+<input
+id="email"
+type="email"
+placeholder="Your email address"
+autocomplete="email"
+required
+>
+
 <button type="submit">Continue →</button>
+
 </form>
 
-<p class="subtitle">🔒 We will never ask for your Apple ID password. This email form is not an Apple sign-in.</p>
+<p class="subtitle">
+🔒 We will never ask for your Apple ID password.
+This email form is not an Apple sign-in.
+</p>
+
 </section>
 
 <section id="plans" class="hidden">
 
 <h2 class="section-title">Choose Your Plan</h2>
+
 <p class="customer" id="customer"></p>
 
 <div class="plan-card">
+
 <div class="plan-label">ANNUAL PLAN</div>
+
 <h3>1 Year Subscription</h3>
-<div class="price">GH₵236.35 <small>/ plan</small></div>
-<p class="description">One-year subscription package.</p>
+
+<div class="price">$20 <small>/ plan</small></div>
+
+<p class="description">
+One-year subscription package.
+</p>
 
 <div class="plan-icons">
+
 <img class="app-image" src="apple-music.jpeg" alt="Apple Music">
 <img class="app-image" src="icloud-plus.jpeg" alt="iCloud+">
 <img class="app-image" src="apple-tv.jpeg" alt="Apple TV+">
 <img class="app-image" src="apple-arcade.jpeg" alt="Apple Arcade">
 <img class="app-image" src="apple-news.jpeg" alt="Apple News+">
 <img class="app-image" src="apple-fitness.jpeg" alt="Apple Fitness+">
+
 </div>
 
-<button class="pay" type="button" onclick="pay('1 Year Subscription')">
+<button class="pay" type="button"
+onclick="pay('1 Year Subscription',20)">
 Continue to Payment →
 </button>
+
 </div>
 
 <div class="plan-card featured">
+
 <div class="plan-label">PREMIUM PLAN</div>
+
 <h3>Unlimited</h3>
-<div class="price">GH₵590.89 <small>/ plan</small></div>
-<p class="description">Unlimited subscription package.</p>
+
+<div class="price">$50 <small>/ plan</small></div>
+
+<p class="description">
+Unlimited subscription package.
+</p>
 
 <div class="plan-icons">
+
 <img class="app-image" src="apple-music.jpeg" alt="Apple Music">
 <img class="app-image" src="icloud-plus.jpeg" alt="iCloud+">
 <img class="app-image" src="apple-tv.jpeg" alt="Apple TV+">
 <img class="app-image" src="apple-arcade.jpeg" alt="Apple Arcade">
 <img class="app-image" src="apple-news.jpeg" alt="Apple News+">
 <img class="app-image" src="apple-fitness.jpeg" alt="Apple Fitness+">
+
 </div>
 
-<p class="included">Includes the six services shown above, subject to the subscription access you are authorized to provide.</p>
+<p class="included">
+Includes the six services shown above, subject to the subscription access you are authorized to provide.
+</p>
 
-<button class="pay purple" type="button" onclick="pay('Unlimited')">
+<button class="pay purple" type="button"
+onclick="pay('Unlimited',50)">
 Continue to Payment →
 </button>
+
 </div>
 
 <section class="features">
-<div class="feature"><b>🔒</b>Secure<br>payment</div>
-<div class="feature"><b>⚡</b>Easy<br>ordering</div>
-<div class="feature"><b>▤</b>Moolre<br>checkout</div>
-<div class="feature"><b>♬</b>Customer<br>support</div>
-</section>
 
-<div class="notice">
-Payments are processed through Moolre. Check that the checkout amount matches your selected plan before confirming payment.
+<div class="feature">
+<b>🔒</b>
+Secure<br>payment
+</div>
+
+<div class="feature">
+<b>⚡</b>
+Easy<br>ordering
+</div>
+
+<div class="feature">
+<b>▤</b>
+Moolre<br>checkout
+</div>
+
+<div class="feature">
+<b>♬</b>
+Customer<br>support
 </div>
 
 </section>
+
+<div class="notice">
+Payments are processed through Moolre.
+Your payment currency and amount will be displayed at Moolre checkout.
+Confirm the GH₵ amount before paying.
+</div>
+
+</section>
+
 </main>
 
 <footer>
+
 <strong> APPLE SUBSCRIPTION</strong><br>
 Premium subscription store · Checkout powered by Moolre.<br>
 Independent store. Not affiliated with Apple Inc.
+
 </footer>
 
 <script>
-const MOOLRE_LINK = "https://pos.moolre.com/uHdayvFRc6SI9PpDEl0rWK1Ao7NO43";
+
+const MOOLRE_LINK =
+"https://pos.moolre.com/uHdayvFRc6SI9PpDEl0rWK1Ao7NO43";
 
 let customerEmail = "";
 
-document.getElementById("loginForm").addEventListener("submit", function(event) {
+document.getElementById("loginForm").addEventListener("submit",function(event){
+
 event.preventDefault();
 
-customerEmail = document.getElementById("email").value.trim();
+customerEmail =
+document.getElementById("email").value.trim();
 
-if (!customerEmail) return;
+if(!customerEmail) return;
 
 document.getElementById("customer").textContent =
 "Ordering as: " + customerEmail;
@@ -298,20 +562,28 @@ document.getElementById("plans").scrollIntoView({
 behavior:"smooth",
 block:"start"
 });
+
 });
 
-function pay(plan) {
-if (!customerEmail) {
+function pay(plan,price){
+
+if(!customerEmail){
+
+alert("Please enter your email address first.");
+
 document.getElementById("login").scrollIntoView({
 behavior:"smooth"
 });
+
 return;
+
 }
 
-// Opens your existing Moolre payment link directly.
-// The amount must also be configured in your Moolre checkout.
+// Go directly to the existing Moolre checkout.
 window.location.href = MOOLRE_LINK;
+
 }
+
 </script>
 
 </body>
