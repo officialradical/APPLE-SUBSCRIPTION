@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Apple Subscription</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f5f7;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,Arial,sans-serif}
+header{padding:20px;display:flex;justify-content:space-between;align-items:center;background:#fff}
+.logo{font-size:19px;font-weight:750;letter-spacing:-.6px}
+nav a{color:#555;text-decoration:none;font-size:13px}
+main{max-width:650px;margin:35px auto;padding:18px}
+.hero{text-align:center;padding:35px 10px}
+.hero .apple{font-size:55px}
+.hero h1{font-size:36px;letter-spacing:-1.5px;margin:12px 0}
+.hero p{color:#777;line-height:1.6}
+.panel{background:white;padding:25px;border-radius:22px;margin-top:20px;box-shadow:0 5px 25px #00000008}
+input{width:100%;padding:16px;border:1px solid #ddd;border-radius:12px;font-size:15px;margin:12px 0}
+button{width:100%;padding:16px;border:0;border-radius:12px;background:#111;color:white;font-size:16px;font-weight:650;cursor:pointer}
+button:disabled{opacity:.5}
+.plan{border:1px solid #e3e3e3;border-radius:17px;padding:20px;margin-top:15px}
+.plan h3{margin:0 0 8px}
+.price{font-size:32px;font-weight:750;margin:12px 0}
+.plan button{margin-top:10px}
+.secondary{background:#f0f0f2;color:#222}
+.small{font-size:12px;color:#777;line-height:1.6}
+.hidden{display:none}
+footer{text-align:center;padding:30px;color:#888;font-size:12px}
+.notice{background:#f5f5f7;padding:13px;border-radius:10px;font-size:12px;color:#666;line-height:1.6}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"> APPLE SUBSCRIPTION</div>
+  <nav><a href="#login">My Account</a></nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="apple"></div>
+    <h1>Apple Subscription</h1>
+    <p>Choose your subscription plan.<br>Simple ordering. Convenient payment.</p>
+  </section>
+
+  <section class="panel" id="login">
+    <h2>Welcome</h2>
+    <p>Enter your iCloud email address to continue.</p>
+    <form id="loginForm">
+      <input id="email" type="email" placeholder="Your iCloud email address" required>
+      <button type="submit">Continue</button>
+    </form>
+    <p class="small">We will never ask for your Apple ID password.</p>
+  </section>
+
+  <section class="panel hidden" id="plans">
+    <h2>Choose Your Plan</h2>
+    <p class="small" id="customer"></p>
+
+    <div class="plan">
+      <h3>1 Year Subscription</h3>
+      <div class="price">$25</div>
+      <p class="small">One-year subscription package.</p>
+      <button onclick="pay('1 Year Subscription',25)">
+        Continue to Payment
+      </button>
+    </div>
+
+    <div class="plan">
+      <h3>Unlimited</h3>
+      <div class="price">$50</div>
+      <p class="small">Unlimited subscription package.</p>
+      <button onclick="pay('Unlimited',50)">
+        Continue to Payment
+      </button>
+    </div>
+
+    <p class="notice">
+      Payments are processed through Moolre. The actual payment
+      currency and amount depend on your Moolre checkout settings.
+    </p>
+  </section>
+
+  <section class="panel hidden" id="orders">
+    <h2>My Orders</h2>
+    <p class="small">Your account email:</p>
+    <p id="orderEmail"></p>
+    <p class="notice">
+      Your order history will appear here once secure account
+      verification and order storage have been connected.
+    </p>
+  </section>
+</main>
+
+<footer>
+  Apple Subscription Store<br>
+  Secure checkout through Moolre.
+  <p>Independent subscription store. Not affiliated with Apple Inc.</p>
+</footer>
+
+<script>
+const MOOLRE_LINK =
+"https://pos.moolre.com/uHdayvFRc6SI9PpDEl0rWK1Ao7NO43";
+
+let customerEmail = "";
+
+document.getElementById("loginForm").addEventListener("submit",function(e){
+  e.preventDefault();
+
+  customerEmail=document.getElementById("email").value.trim();
+
+  if(!customerEmail) return;
+
+  document.getElementById("customer").textContent =
+    "Ordering as: "+customerEmail;
+
+  document.getElementById("orderEmail").textContent=customerEmail;
+
+  document.getElementById("plans").classList.remove("hidden");
+  document.getElementById("orders").classList.remove("hidden");
+
+  document.getElementById("plans").scrollIntoView({behavior:"smooth"});
+});
+
+function pay(plan,price){
+  if(!customerEmail){
+    alert("Please enter your email first.");
+    return;
+  }
+
+  const confirmed=confirm(
+    "You selected "+plan+" for $"+price+
+    ". Continue to Moolre payment?"
+  );
+
+  if(confirmed){
+    window.location.href=MOOLRE_LINK;
+  }
+}
+</script>
+</body>
+</html>
